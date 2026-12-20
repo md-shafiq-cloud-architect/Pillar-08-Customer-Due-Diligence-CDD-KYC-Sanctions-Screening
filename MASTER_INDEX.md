@@ -32,3 +32,18 @@
 | Subject-02-FATF-Politically-Exposed-Persons-PEPs | `code_13_anti_discrimination_pep_compliance.py` | `[3]` | Anti-Discrimination Law Alignment & Function-Based PEP Screening Guard |
 | Subject-02-FATF-Politically-Exposed-Persons-PEPs | `code_14_pep_shell_company_redflag_detector.py` | `[1, 3]` | Annex 1 & Rec 24 Shell Company, Salary Mismatch & Rounded Transaction Detector |
 | Subject-02-FATF-Politically-Exposed-Persons-PEPs | `code_15_pep_high_risk_sector_country_gate.py` | `[2, 3]` | Annex 1 High-Risk Sector (Defense/Extractive/Casino) & Non-UNCAC Country Gate |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_01_bo_25_percent_control_prong_gate.py` | `[1]` | 25% Ownership Prong and Mandatory Control Prong Verification Gate (31 CFR 1010.230) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_02_multi_tier_indirect_ownership_calculator.py` | `[1]` | Multi-Tier Indirect Corporate Beneficial Ownership Calculator (FinCEN Q3 Math) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_03_cip_photocopy_us_ssn_validator.py` | `[1]` | Representative Certification, CIP Photocopy & U.S. Person SSN-Only Guard (Nov 2026) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_04_bo_five_year_retention_lock.py` | `[1]` | Five-Year Post-Closure Beneficial Ownership Record Retention Lock (31 CFR 1010.230(i)(2)) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_05_fin_2026_r001_multi_account_relief.py` | `[1]` | FinCEN FIN-2026-R001 Exceptive Relief for Subsequent Legal Entity Accounts |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_06_existing_account_risk_trigger_monitor.py` | `[1]` | Pre-May 2018 Account & Event-Driven Risk-Trigger BO Update Monitor (Q13-Q17) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_07_pooled_investment_control_only_gate.py` | `[1]` | Pooled Investment Vehicle Control-Prong-Only Exemption Gate (FinCEN Q18) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_08_cta_boi_aug_2026_bank_cdd_lock.py` | `[1]` | August 2026 BOI Final Rule vs Mandatory Bank 31 CFR 1010.230 CDD Lock |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_09_trust_co_trustee_entity_resolver.py` | `[2]` | Multi-Trustee and Legal Entity Trustee Beneficial Ownership Resolver (FinCEN Q19-Q20) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_10_sole_prop_nonprofit_exclusion_guard.py` | `[2]` | Sole Proprietorship Exclusion & Non-Profit Control-Prong-Only Guard (FinCEN Q21-Q23) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_11_us_vs_foreign_exchange_soe_gate.py` | `[2]` | U.S. Public Exchange Exemption vs Foreign Exchange & Commercial SOE Gate (Q24-Q28) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_12_retail_credit_50k_cap_guard.py` | `[2]` | Point-of-Sale Private Label Retail Credit $50,000 Exemption Guard (FinCEN Q29) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_13_equipment_finance_lease_exemption.py` | `[2]` | Equipment Finance & Leasing Direct-Vendor Zero-Cash-Refund Exemption (Q30-Q31) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_14_ctr_independent_business_aggregation.py` | `[2]` | Independent Multi-Business CTR Non-Aggregation & Part 1 Beneficiary Filter (Q32-Q33) |
+| Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_15_customer_risk_profile_baseline_lock.py` | `[2]` | Customer Relationship Nature & Purpose Risk Profile Baseline Lock (FinCEN Q34-Q37) |
