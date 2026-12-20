@@ -47,3 +47,18 @@
 | Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_13_equipment_finance_lease_exemption.py` | `[2]` | Equipment Finance & Leasing Direct-Vendor Zero-Cash-Refund Exemption (Q30-Q31) |
 | Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_14_ctr_independent_business_aggregation.py` | `[2]` | Independent Multi-Business CTR Non-Aggregation & Part 1 Beneficiary Filter (Q32-Q33) |
 | Subject-03-FinCEN-CDD-Rule-Beneficial-Ownership-FIN-2018-G001 | `code_15_customer_risk_profile_baseline_lock.py` | `[2]` | Customer Relationship Nature & Purpose Risk Profile Baseline Lock (FinCEN Q34-Q37) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_01_board_approved_written_cip_lock.py` | `[1]` | Board-Approved Written CIP & Formal Banking Account Scope Lock (31 CFR 1020.220) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_02_cip_account_scope_exemption_filter.py` | `[1]` | FFIEC CIP Account Definition & Regulatory Exemption Filter (ERISA / Public Entities) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_03_four_mandatory_cip_fields_gate.py` | `[1]` | Four Mandatory Pre-Opening CIP Customer Information Fields Gate (Name, DOB, Address, ID) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_04_tin_applied_for_and_2025_third_party_tin.py` | `[1]` | Applied-For TIN Exception & July 2025 All-Account Third-Party TIN Exemption Order |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_05_non_us_person_passport_id_validator.py` | `[1]` | Non-U.S. Person Passport, Alien Registration & Government Photo ID Validator |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_06_documentary_photo_id_verifier.py` | `[1]` | Documentary Identity Verification (Unexpired Gov Photo ID & Incorporation Docs) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_07_non_documentary_cip_corroboration.py` | `[1]` | Non-Documentary CIP Identity Corroboration (Credit Bureau, Public DB, FI Reference) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_08_high_risk_additional_cip_verification.py` | `[1]` | Additional Verification Procedures for High-Risk & Non-Face-to-Face Customers |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_09_lack_of_verification_sar_escalation.py` | `[1]` | Lack of Identity Verification Account Restriction, Closure & SAR Escalation Gate |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_10_cip_five_year_recordkeeping_lock.py` | `[1]` | Five-Year Post-Closure CIP Information & Verification Method Recordkeeping Lock |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_11_gov_list_ofac_314a_screening_gate.py` | `[1]` | Government List Comparison, OFAC & FinCEN Section 314(a) Screening Gate |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_12_adequate_pre_opening_customer_notice.py` | `[1]` | Adequate Pre-Opening Customer CIP Disclosure Notice Gate (31 CFR 1020.220(a)(5)) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_13_inter_fi_cip_reliance_contract_lock.py` | `[1]` | Reliance on Another Federal Regulated Financial Institution for CIP Performance |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_14_insurance_premium_finance_exemption.py` | `[1]` | Property & Casualty Insurance Premium Finance Loan CIP Exemption (FinCEN Oct 5, 2020 Order) |
+| Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_15_cip_examiner_10_step_audit_engine.py` | `[1]` | FFIEC Examiner 10-Step CIP Testing & Sample Account Audit Engine (Pages 9-12) |
