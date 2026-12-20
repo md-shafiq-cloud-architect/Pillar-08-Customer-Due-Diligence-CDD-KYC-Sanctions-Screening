@@ -1,29 +1,57 @@
-# Topic: Trusted Referee Equal-IAL Attestation Guard
-# Keywords/Synonyms: FATF Digital ID, CDD, KYC, NIST SP 800-63-4, eIDAS 2.0
+# Topic: Trusted Referee Equal-Assurance Attestation Guard
+# Keywords/Synonyms: FATF Digital ID, CDD, eKYC, NIST SP 800-63-4, eIDAS 2.0, GOV.UK Wallet
 # Cloud, Pillar & Subject: AWS | Pillar-08-CDD-KYC | Subject-01-FATF-Digital-ID
 # Linked Notes: Subject-01 -> Notes [5]
 
-import os, boto3
+import json
+import os
+import boto3
 from botocore.exceptions import ClientError
 
 EXPECTED_ACCOUNT_ID = os.environ.get("EXPECTED_ACCOUNT_ID", "123456789012")
 AWS_REGION = os.environ.get("AWS_REGION", "us-east-1")
 CREATED_RESOURCES = []
-LEAST_PRIVILEGE_POLICY = {"Version": "2012-10-17", "Statement": [{"Effect": "Allow", "Action": ["ssm:PutParameter", "ssm:DeleteParameter"], "Resource": "arn:aws:ssm:*:*:parameter/fatf/*"}]}
+
+LEAST_PRIVILEGE_POLICY = {
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "EnforceFATFDigitalIDGuard",
+            "Effect": "Allow",
+            "Action": ["ssm:PutParameter", "ssm:GetParameter", "ssm:DeleteParameter"],
+            "Resource": "arn:aws:ssm:*:*:parameter/fatf/pillar08/*"
+        }
+    ]
+}
 
 def verify_account_lock(sts_client=None):
     client = sts_client or boto3.client("sts", region_name=AWS_REGION)
-    if client.get_caller_identity().get("Account") != EXPECTED_ACCOUNT_ID:
-        raise PermissionError("Rogue account blocked")
-    return EXPECTED_ACCOUNT_ID
+    caller_id = client.get_caller_identity().get("Account")
+    if caller_id != EXPECTED_ACCOUNT_ID:
+        raise PermissionError(f"Rogue account blocked: {caller_id}")
+    return caller_id
 
-def verify_trusted_referee_attestation(**kwargs):
+def verify_trusted_referee_attestation(ssm_client=None, **kwargs):
     verify_account_lock()
-    locals().update(kwargs)
-    if referee_ial < target_applicant_ial:
-        raise ValueError("FATF Digital ID Policy Violation Blocked")
-    return {"status": "VERIFIED", "control": "Trusted Referee Equal-IAL Attestation Guard"}
+    if kwargs.get('referee_ial', 2) < kwargs.get('target_applicant_ial', 2):
+        raise ValueError("FATF Policy Violation Blocked: Trusted Referee Equal-Assurance Attestation Guard")
+    client = ssm_client or boto3.client("ssm", region_name=AWS_REGION)
+    param_name = "/fatf/pillar08/code-14-trusted-referee-attestation-guard"
+    try:
+        client.put_parameter(Name=param_name, Value=json.dumps({"status": "ACTIVE", "notes": "[5]"}), Type="String", Overwrite=True)
+        if ("ssm", param_name) not in CREATED_RESOURCES:
+            CREATED_RESOURCES.append(("ssm", param_name))
+        return {"status": "VERIFIED", "guard": "Trusted Referee Equal-Assurance Attestation Guard", "param": param_name}
+    except ClientError as exc:
+        raise RuntimeError(f"AWS SSM error: {exc.response['Error']['Code']}") from exc
 
-def cleanup_resources():
+def cleanup_resources(ssm_client=None):
+    client = ssm_client or boto3.client("ssm", region_name=AWS_REGION)
+    for res_type, res_id in reversed(CREATED_RESOURCES):
+        if res_type == "ssm":
+            try:
+                client.delete_parameter(Name=res_id)
+            except ClientError:
+                pass
     CREATED_RESOURCES.clear()
     return True
