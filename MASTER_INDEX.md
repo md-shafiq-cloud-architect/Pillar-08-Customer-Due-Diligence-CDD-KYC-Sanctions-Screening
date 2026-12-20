@@ -62,3 +62,18 @@
 | Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_13_inter_fi_cip_reliance_contract_lock.py` | `[1]` | Reliance on Another Federal Regulated Financial Institution for CIP Performance |
 | Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_14_insurance_premium_finance_exemption.py` | `[1]` | Property & Casualty Insurance Premium Finance Loan CIP Exemption (FinCEN Oct 5, 2020 Order) |
 | Subject-04-FFIEC-BSA-AML-Customer-Identification-Program-CIP | `code_15_cip_examiner_10_step_audit_engine.py` | `[1]` | FFIEC Examiner 10-Step CIP Testing & Sample Account Audit Engine (Pages 9-12) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_01_ofac_scp_mitigation_factor_engine.py` | `[1]` | OFAC Economic Sanctions Enforcement Mitigation Engine (General Factors E & F) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_02_management_commitment_compliance_culture.py` | `[1]` | OFAC SCP Pillar 1 Management Commitment, Sanctions Officer & Culture of Compliance |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_03_ofac_risk_matrix_ma_due_diligence.py` | `[1]` | OFAC Risk Matrices Onboarding & Pre/Post M&A Sanctions Due Diligence Engine |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_04_sls_sdn_ssi_daily_sync_interdict.py` | `[1]` | OFAC Sanctions List Service (SLS) Daily SDN/SSI Sync & Transaction Interdiction |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_05_ip_geolocation_sanctions_blocker.py` | `[1]` | Comprehensive OFAC Embargoed Jurisdiction IP Geolocation Real-Time Blocker |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_06_ten_year_ofac_recordkeeping_lock.py` | `[1]` | Ten-Year OFAC Sanctions & Blocked Property Recordkeeping Lock (31 CFR 501.601 — May 2025) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_07_independent_scp_audit_remediation.py` | `[1]` | OFAC SCP Pillar 4 Independent Testing, Auditing & Immediate Deficiency Remediation |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_08_annual_role_based_ofac_training_gate.py` | `[1]` | OFAC SCP Pillar 5 Annual Risk-Based Employee & Stakeholder Training Gate |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_09_foreign_subsidiary_facilitation_blocker.py` | `[1]` | Foreign Subsidiary Facilitation & U.S.-Origin Re-Export Blocker (Root Causes III & IV) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_10_usd_swift_wire_stripping_detector.py` | `[1]` | U.S. Financial System Wire Stripping & Sanctioned Origin Masking Detector (Root Cause V) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_11_fuzzy_matching_swift_bic_filter_guard.py` | `[1]` | Sanctions Screening Fuzzy Matching (Habana/Kuba/Soudan) & SWIFT BIC Filter Guard (Root Cause VI) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_12_ofac_50_percent_aggregated_ownership.py` | `[1]` | OFAC 50 Percent Rule Aggregated SDN/Blocked Ownership Blocker (Root Cause VII) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_13_centralized_scp_consistency_enforcer.py` | `[1]` | Centralized Global SCP Governance & Uniform Escalation Enforcer (Root Cause VIII) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_14_non_standard_trade_shadow_fleet_guard.py` | `[1]` | Non-Standard Payment Practices, AIS Manipulation & Shadow Fleet Guard (Root Cause IX) |
+| Subject-05-OFAC-Sanctions-Compliance-Program-Framework | `code_15_individual_officer_liability_attestation.py` | `[1]` | Individual Managerial & Employee Sanctions Liability Accountability Lock (Root Cause X) |
