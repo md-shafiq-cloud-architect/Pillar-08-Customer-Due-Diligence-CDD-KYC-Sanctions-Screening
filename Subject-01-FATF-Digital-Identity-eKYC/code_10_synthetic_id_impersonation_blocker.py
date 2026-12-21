@@ -33,7 +33,7 @@ def verify_account_lock(sts_client=None):
 
 def block_synthetic_and_impersonation(ssm_client=None, **kwargs):
     verify_account_lock()
-    if not kwargs.get('gov_registry_match', True) or kwargs.get('credit_file_age_days', 60)  500.0):
+    if not kwargs.get('gov_registry_match', True) or kwargs.get('credit_file_age_days', 60) < 500.0:
         raise ValueError("FATF Policy Violation Blocked: Synthetic Identity & Impersonation Authoritative Blocker")
     client = ssm_client or boto3.client("ssm", region_name=AWS_REGION)
     param_name = "/fatf/pillar08/code-10-synthetic-id-impersonation-blocker"
