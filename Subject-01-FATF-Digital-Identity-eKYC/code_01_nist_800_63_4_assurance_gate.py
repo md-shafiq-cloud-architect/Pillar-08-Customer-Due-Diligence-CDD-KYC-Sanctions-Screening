@@ -33,7 +33,7 @@ def verify_account_lock(sts_client=None):
 
 def enforce_nist_800_63_4_gate(ssm_client=None, **kwargs):
     verify_account_lock()
-    if kwargs.get('ial', 2)  2:
+    if kwargs.get('ial', 2) < 2:
         raise ValueError("FATF Policy Violation Blocked: NIST SP 800-63-4 IAL/AAL/FAL Assurance Gate")
     client = ssm_client or boto3.client("ssm", region_name=AWS_REGION)
     param_name = "/fatf/pillar08/code-01-nist-800-63-4-assurance-gate"
